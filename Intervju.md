@@ -13,3 +13,11 @@ Dodijeljena tema: "Aplikacija za apoteku"
 11. Kakav meni treba da bude i koje su njegove osnovne funkcije koje očekujete?
    a) koje još prozore pored menija treba da ima ova aplikacija?
 12. Ako imate dodatnih želja vezano za strukturu i funkcionalnost aplikacije molimo navedite ih.
+
+
+**Komentar**:
+Ovo sada govorim kao demonstrator. Pitanja su toliko općenita da sam mogao zamijeniti temu projekta, a da sva pitanja budu i dalje validna. Svrha projekta je bilo da izaberete sebi temu ili da vam bude dodijeljena, pa da vi sami istražite i osmislite projekat, te da ga implementujete koristeći znanje s predmeta. Napisat ću kratko ideju aplikacije, a vama se ostavlja da implementujete kako treba.
+
+
+**Odgovori**:
+Aplikacija za apoteku treba da omoguću uposlenicima apoteke da vode evidencije o lijekovima koje imaju dostupne, o onim koje imaju na stanju, o receptima, kao i računima koji su izdati. Aplikacija mora omogućiti uposlenicima apoteke i da registruju nove lijekove, da pretražuju postojeće, ali i da brišu lijekove ukoliko se oni više ne proizovde i nisu dostupni. Potrebno je, između ostalog, omogućiti da se generišu izvještaji o poslovanju apoteke. Aplikacija treba da podrži spašavanje i učitavanje podataka o lijekovima čak i u različitim instalacijama aplikacije. Nadam se da ćete uspjeti implementovati sve kako je zamišljeno.
